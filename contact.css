@@ -1,0 +1,109 @@
+
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex-grow: 1;
+  
+}
+.main2{
+    padding-top: 7.5rem;
+ }
+.contact-container{
+    display: grid;
+    grid-template-areas: 
+    "tableheader tableheader "
+    "formarea infoarea";
+    grid-template-columns: auto auto;
+    grid-row: auto auto;
+    column-gap: 1.5rem;
+    padding: 0.5rem;
+}
+.tableheader{
+  grid-area: tableheader;
+  padding: 1rem;
+  text-align: center;
+}
+.formarea{
+    grid-area: formarea;
+    display: flex;
+    flex-direction: column;
+    align-content: right;
+    gap:0.5rem;
+    background:linear-gradient(to right,rgb(125, 183, 160),rgb(58, 229, 132));
+    padding: 10px;
+    border-radius: 10px;
+
+}
+.formarea input{
+    border-radius: 5px;
+    border: none;
+    height: 9%;
+    width: 67%;
+}
+.formarea textarea{
+    border-radius: 5px;
+    border: none;
+    width: 67%;
+}
+.infoarea{
+    grid-area: infoarea;
+    display: flex;
+    flex-direction: column;
+    align-content: right;
+    
+   
+}
+label h2{
+    text-align: left;
+}
+.infoarea h3,h2,span{
+    text-align: right;
+}
+.infoarea span{
+    color: rgba(129, 212, 133, 0.915);
+}
+
+.btn-prop{
+    font-size: 15px;
+    padding: 0.5rem;
+    border-radius: 10px;
+    border-color: rgb(22, 18, 18);
+    border: 2px solid;
+    color:rgb(223, 234, 227);
+    background: rgba(63, 109, 81, 0.712);
+    width:35.5%;
+    height:9.5%;
+}
+.btn-prop:hover{
+    color:rgba(62, 174, 107, 0.712);
+    background: rgb(223, 234, 227);
+}
+@media (max-width: 568px) {
+    .contact-container{
+        display:flex;
+        flex-direction:column;
+        padding-bottom: 3rem;
+        gap:1.5rem;
+        margin: auto;
+    }
+    .tableheader{
+        order: 1;
+    }
+    .formarea{
+        order:2;
+        padding: auto;
+        margin: auto;
+    }
+    .infoarea{
+        order:3;
+       
+    }
+    .infoarea h3,h2,span{
+        text-align: center;
+    }
+}
